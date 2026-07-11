@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+churn_model.pkl
+scaler.pkl
+
+.DS_Store
